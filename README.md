@@ -1,29 +1,49 @@
+````html
+<!-- ========================================= -->
+<!-- YUS | PERSONAL GITHUB README              -->
+<!-- Inspired by Mr. Robot / Elliot Alderson   -->
+<!-- ========================================= -->
 
 <div align="center">
 
-# `yus@localhost`
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:101810,100:003b1b&height=180&section=header&text=YUS%40LOCALHOST&fontSize=42&fontColor=00FF41&fontAlignY=38&desc=Hello%2C%20friend.&descSize=17&descColor=aaaaaa&descAlignY=60&animation=fadeIn" />
 
-```bash
-$ whoami
-```
+<br/>
 
-**Hello, friend.**
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=400&size=14&duration=3500&pause=1200&color=00FF41&center=true&vCenter=true&width=500&lines=Informatics+Student;Learning+to+build+things.;Understanding+the+system...;Always+learning..." alt="Typing SVG" />
 
-*I'm just trying to figure things out.*
+<br/><br/>
+
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF41?style=flat-square&labelColor=0a0a0a" />
 
 </div>
 
 ---
 
-### `01 // identity`
+<!-- ABOUT -->
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### `01 // whoami`
 
 ```bash
-USER        : Yus
-ROLE        : Informatics Student
-LOCATION    : Bali, Indonesia
-ENVIRONMENT : Linux / Development
-STATUS      : Always learning...
-```
+$ whoami
+
+Yus
+
+$ role
+Informatics Student
+
+$ location
+Bali, Indonesia
+
+$ status
+Always learning...
+````
+
+\</td> \<td width="50%" valign="top">
 
 ### `02 // interests`
 
@@ -33,23 +53,49 @@ $ ls ~/interests/
 web-development/
 technology/
 photography/
+
+$ ls ~/hobbies/
+
+reading/
+running/
+photography/
 ```
+
+\</td> \</tr> \</table>
+
+---
+
+\<!-- TECH STACK -->
+
+\<div align="center">
 
 ### `03 // technology`
 
 **Languages & Frameworks**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,tailwind,mysql,java,python&theme=dark" />
-</p>
+\<img src="[https://skillicons.dev/icons?i=html,css,js,php,laravel,tailwind,mysql,java,python&theme=dark](https://skillicons.dev/icons?i=html,css,js,php,laravel,tailwind,mysql,java,python\&theme=dark)" />
 
-**Tools & Environment**
+\<br/>\<br/>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,bruno&theme=dark" />
-</p>
+**Development Tools**
 
-### `04 // currently_learning`
+\<img src="[https://skillicons.dev/icons?i=git,github,linux,vscode,postman,bruno&theme=dark](https://skillicons.dev/icons?i=git,github,linux,vscode,postman,bruno\&theme=dark)" />
+
+\<br/>
+
+\<sub> Git · GitHub · Linux · VS Code · Postman · Bruno · FileZilla \</sub>
+
+\</div>
+
+---
+
+\<!-- CURRENT LEARNING -->
+
+\<div align="center">
+
+### `04 // learning.log`
+
+\</div>
 
 ```bash
 $ cat learning.log
@@ -59,35 +105,92 @@ $ cat learning.log
 [+] Tailwind CSS
 [+] REST API
 
-[STATUS] In progress...
+[STATUS] Everything is still in progress.
 ```
-
-### `05 // outside_the_screen`
-
-```bash
-$ ls ~/life/
-
-reading/
-running/
-photography/
-```
-
-### `06 // find_me`
-
-```bash
-$ ssh github
-```
-
-[github.com/kasepsyudin-star](https://github.com/kasepsyudin-star)
 
 ---
 
-<div align="center">
+\<!-- CURRENT ENVIRONMENT -->
+
+\<table width="100%"> \<tr> \<td width="50%" valign="top">
+
+### `05 // environment`
 
 ```bash
-$ echo "Control is an illusion."
+$ uname -a
+
+Development Environment
+
+$ ls ~/tools/
+
+git
+vscode
+postman
+bruno
+filezilla
+linux
 ```
 
-**Goodbye, friend.**
+\</td>
+\<td width="50%" valign="top">
 
-</div>
+### `06 // mindset`
+
+```bash
+$ cat mindset.txt
+
+Learn.
+Build.
+Break things.
+Understand why.
+Repeat.
+```
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+\<!-- CONNECTION -->
+
+\<div align="center">
+
+### `07 // find_me`
+
+\<br/>
+
+\<a href="[https://github.com/kasepsyudin-star](https://github.com/kasepsyudin-star)">
+\<img src="[https://img.shields.io/badge/GITHUB-00FF41?style=for-the-badge&logo=github&logoColor=black&labelColor=0a0a0a](https://img.shields.io/badge/GITHUB-00FF41?style=for-the-badge\&logo=github\&logoColor=black\&labelColor=0a0a0a)" />
+\</a>
+
+\<br/>\<br/>
+
+```bash
+$ connect --github
+
+Connection established.
+```
+
+\<br/>
+
+\</div>
+
+---
+
+\<!-- FOOTER -->
+
+\<div align="center">
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:003b1b,50:101810,100:050505&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:003b1b,50:101810,100:050505\&height=100\&section=footer)" />
+
+\<sub>
+"Hello, friend. You're not alone in this system."
+\</sub>
+
+\<br/>\<br/>
+
+\<img src="[https://img.shields.io/badge/BUILT_WITH-CURIOSITY-00FF41?style=flat-square&labelColor=0a0a0a](https://img.shields.io/badge/BUILT_WITH-CURIOSITY-00FF41?style=flat-square\&labelColor=0a0a0a)" />
+
+\</div>
+\`\`\`

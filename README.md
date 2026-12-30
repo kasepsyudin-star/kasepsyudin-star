@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0d1117&height=180&section=header&text=justin@localhost&fontColor=3fb950&fontSize=48&fontAlignY=40&desc=Hello%2C%20friend.%20%E2%80%94%20Informatics%20Student%20%2F%2F%20Bali&descAlignY=62&descSize=14&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0d1117&height=180&section=header&text=justin@localhost&fontColor=3fb950&fontSize=48&fontAlignY=40&desc=Hello%2C%20friend&descAlignY=62&descSize=14&animation=fadeIn" width="100%" />
 
 </div>
 

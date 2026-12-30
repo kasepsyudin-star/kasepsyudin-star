@@ -1,196 +1,120 @@
-````html
-<!-- ========================================= -->
-<!-- YUS | PERSONAL GITHUB README              -->
-<!-- Inspired by Mr. Robot / Elliot Alderson   -->
-<!-- ========================================= -->
+```html
+<!-- ======================================== -->
+<!-- YUS // PERSONAL ARCHIVE                 -->
+<!-- ======================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:101810,100:003b1b&height=180&section=header&text=YUS%40LOCALHOST&fontSize=42&fontColor=00FF41&fontAlignY=38&desc=Hello%2C%20friend.&descSize=17&descColor=aaaaaa&descAlignY=60&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,100:17231a&height=200&text=YUS&fontColor=eeeeee&fontSize=75&fontAlignY=45&desc=PERSONAL%20ARCHIVE%20%2F%2F%20BALI%2C%20INDONESIA&descColor=00FF41&descSize=11&descAlignY=70" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=400&size=14&duration=3500&pause=1200&color=00FF41&center=true&vCenter=true&width=500&lines=Informatics+Student;Learning+to+build+things.;Understanding+the+system...;Always+learning..." alt="Typing SVG" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF41?style=flat-square&labelColor=0a0a0a" />
+<pre>
+    NOT EVERYTHING IS AS IT SEEMS.
+    --------------------------------
+    A developer. A student. An observer.
+</pre>
 
 </div>
 
 ---
 
-<!-- ABOUT -->
-
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="60%" valign="top">
 
-### `01 // whoami`
+## `ABOUT ME`
 
-```bash
-$ whoami
+I'm Yus.
 
-Yus
+An Informatics student interested in
+understanding how things work,
+building things from scratch,
+and exploring technology.
 
-$ role
-Informatics Student
+Currently navigating the world
+of web development.
 
-$ location
-Bali, Indonesia
+</td>
+<td width="40%" align="center" valign="middle">
 
-$ status
-Always learning...
-````
+<img width="100%" src="https://media.giphy.com/media/3o7abB06u9bNzA8lu8/giphy.gif" />
 
-\</td> \<td width="50%" valign="top">
+<sub>OBSERVING THE SYSTEM...</sub>
 
-### `02 // interests`
-
-```bash
-$ ls ~/interests/
-
-web-development/
-technology/
-photography/
-
-$ ls ~/hobbies/
-
-reading/
-running/
-photography/
-```
-
-\</td> \</tr> \</table>
+</td>
+</tr>
+</table>
 
 ---
 
-\<!-- TECH STACK -->
+## `THE WORKSPACE`
 
-\<div align="center">
+<div align="center">
 
-### `03 // technology`
+### LANGUAGES / FRAMEWORKS
 
-**Languages & Frameworks**
+<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,tailwind,mysql,java,python&theme=dark" />
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,php,laravel,tailwind,mysql,java,python&theme=dark](https://skillicons.dev/icons?i=html,css,js,php,laravel,tailwind,mysql,java,python\&theme=dark)" />
+<br/><br/>
 
-\<br/>\<br/>
+### TOOLS / ENVIRONMENT
 
-**Development Tools**
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,bruno&theme=dark" />
 
-\<img src="[https://skillicons.dev/icons?i=git,github,linux,vscode,postman,bruno&theme=dark](https://skillicons.dev/icons?i=git,github,linux,vscode,postman,bruno\&theme=dark)" />
+<br/>
 
-\<br/>
+<sub>FILEZILLA · FILE TRANSFER · DEVELOPMENT TOOLS</sub>
 
-\<sub> Git · GitHub · Linux · VS Code · Postman · Bruno · FileZilla \</sub>
-
-\</div>
+</div>
 
 ---
 
-\<!-- CURRENT LEARNING -->
+## `CURRENTLY EXPLORING`
 
-\<div align="center">
+| SUBJECT | STATUS |
+|:---|:---|
+| Laravel | Learning |
+| JavaScript | Learning |
+| Tailwind CSS | Learning |
+| REST API | Exploring |
 
-### `04 // learning.log`
+---
 
-\</div>
+## `OFFLINE`
 
-```bash
-$ cat learning.log
-
-[+] Laravel
-[+] JavaScript
-[+] Tailwind CSS
-[+] REST API
-
-[STATUS] Everything is still in progress.
+```text
+01. Reading books
+02. Running
+03. Photography
+04. Thinking about things
 ```
 
 ---
 
-\<!-- CURRENT ENVIRONMENT -->
+<div align="center">
 
-\<table width="100%"> \<tr> \<td width="50%" valign="top">
+## `THE CONNECTION`
 
-### `05 // environment`
+<a href="https://github.com/kasepsyudin-star">
+<img src="https://img.shields.io/badge/GITHUB-REPOSITORY-00FF41?style=for-the-badge&logo=github&logoColor=black&labelColor=080808" />
+</a>
 
-```bash
-$ uname -a
+<br/><br/>
 
-Development Environment
+<pre>
+CONNECTION STATUS : ESTABLISHED
 
-$ ls ~/tools/
+END OF FILE.
+</pre>
 
-git
-vscode
-postman
-bruno
-filezilla
-linux
+<sub>
+Somewhere between the real world and the digital one.
+</sub>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:17231a&height=5&section=footer" />
+
+</div>
 ```
-
-\</td>
-\<td width="50%" valign="top">
-
-### `06 // mindset`
-
-```bash
-$ cat mindset.txt
-
-Learn.
-Build.
-Break things.
-Understand why.
-Repeat.
-```
-
-\</td>
-\</tr>
-\</table>
-
----
-
-\<!-- CONNECTION -->
-
-\<div align="center">
-
-### `07 // find_me`
-
-\<br/>
-
-\<a href="[https://github.com/kasepsyudin-star](https://github.com/kasepsyudin-star)">
-\<img src="[https://img.shields.io/badge/GITHUB-00FF41?style=for-the-badge&logo=github&logoColor=black&labelColor=0a0a0a](https://img.shields.io/badge/GITHUB-00FF41?style=for-the-badge\&logo=github\&logoColor=black\&labelColor=0a0a0a)" />
-\</a>
-
-\<br/>\<br/>
-
-```bash
-$ connect --github
-
-Connection established.
-```
-
-\<br/>
-
-\</div>
-
----
-
-\<!-- FOOTER -->
-
-\<div align="center">
-
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:003b1b,50:101810,100:050505&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:003b1b,50:101810,100:050505\&height=100\&section=footer)" />
-
-\<sub>
-"Hello, friend. You're not alone in this system."
-\</sub>
-
-\<br/>\<br/>
-
-\<img src="[https://img.shields.io/badge/BUILT_WITH-CURIOSITY-00FF41?style=flat-square&labelColor=0a0a0a](https://img.shields.io/badge/BUILT_WITH-CURIOSITY-00FF41?style=flat-square\&labelColor=0a0a0a)" />
-
-\</div>
-\`\`\`

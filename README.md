@@ -1,45 +1,55 @@
-<!-- Warna kustom hanya berlaku di header; teks isi mengikuti tema GitHub pengunjung -->
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=160&text=yus%40localhost&fontColor=3fb950&fontSize=42&fontAlignY=40&desc=Hello%2C%20friend.%20%E2%80%94%20Informatics%20Student%20%2F%2F%20Bali&descSize=16&descAlignY=68" width="100%" alt="yus@localhost: Hello, friend. Informatics Student // Bali" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=120&section=header&text=yus@localhost&fontSize=36&fontColor=3fb950&fontAlignY=50&desc=Hello,%20friend.%20%E2%80%94%20Informatics%20Student%20//%20Bali&descAlignY=76&descColor=8b949e" width="100%" alt="yus@localhost header" />
 
 </div>
 
-### `01` identity
+### `01  identity`
 
-**Yus** · Informatics Student · Bali, Indonesia · *Always learning.*
+`Yus` · Informatics Student · Bali, Indonesia · *Always learning.*
 
-### `02` technology_stack
+### `02  technology_stack`
 
-**Frontend**<br>
-<img src="https://skillicons.dev/icons?i=html,css,js,tailwind&theme=dark" height="42" alt="HTML, CSS, JavaScript, Tailwind CSS" />
+**Frontend Development**
 
-**Backend**<br>
-<img src="https://skillicons.dev/icons?i=php,laravel&theme=dark" height="42" alt="PHP, Laravel" />
+<img src="https://skillicons.dev/icons?i=html,css,js,tailwind&theme=dark" alt="Frontend technologies" />
 
-**Database**<br>
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="42" alt="MySQL" />
+**Backend Development**
 
-**Tools & Environment**<br>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman&theme=dark" height="42" alt="Git, GitHub, VS Code, Linux, Postman" />
+<img src="https://skillicons.dev/icons?i=php,laravel&theme=dark" alt="Backend technologies" />
 
-**Creative & Media**<br>
-<img src="https://skillicons.dev/icons?i=ps,pr&theme=dark" height="42" alt="Photoshop, Premiere Pro" /><br>
-<sub>CapCut · Video Editing</sub>
+**Database**
 
-### `03` currently_learning
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="Database technologies" />
 
-`Laravel` · `JavaScript` · `Tailwind CSS` · `REST API`
+**Tools & Environment**
 
-### `04` interests
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman&theme=dark" alt="Development tools" />
 
-Web Development · Technology · Photography · Reading · Running
+**Creative & Media**
 
-### `05` connection
+<img src="https://skillicons.dev/icons?i=photoshop,premiere&theme=dark" alt="Creative tools" />
+
+`CapCut` · Video Editing
+
+### `03  currently_learning`
+
+- Laravel
+- JavaScript
+- Tailwind CSS
+- REST API
+
+### `04  interests`
+
+- Web Development
+- Technology
+- Photography
+- Reading
+- Running
+
+### `05 connection`
 
 [github.com/kasepsyudin-star](https://github.com/kasepsyudin-star)
-
----
 
 <div align="center">
 

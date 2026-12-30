@@ -3,89 +3,91 @@
 
 # `yus@localhost`
 
-### `Hello, friend.`
+```bash
+$ whoami
+```
 
-*Just another human trying to understand the system.*
+**Hello, friend.**
 
-![Profile Views](https://komarev.com/ghpvc/?username=kasepsyudin-star&color=22c55e&style=flat-square&label=VISITORS)
+*I'm just trying to figure things out.*
 
 </div>
 
 ---
 
-### `whoami`
+### `01 // identity`
 
 ```bash
-$ whoami
-Yus
-
-$ role
-Informatics Student
-
-$ location
-Bali, Indonesia
-
-$ interests
-Web Development
-Technology
-Photography
-
-$ currently_learning
-Laravel
-JavaScript
-Tailwind CSS
-REST API
-
-$ hobbies
-Reading
-Running
-Photography
-
-$ status
-Always learning...
+USER        : Yus
+ROLE        : Informatics Student
+LOCATION    : Bali, Indonesia
+ENVIRONMENT : Linux / Development
+STATUS      : Always learning...
 ```
 
-### `tech_stack`
+### `02 // interests`
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,tailwind,mysql,java,python&theme=dark" alt="Tech Stack"/>
+```bash
+$ ls ~/interests/
+
+web-development/
+technology/
+photography/
+```
+
+### `03 // technology`
+
+**Languages & Frameworks**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,tailwind,mysql,java,python&theme=dark" />
 </p>
 
-### `tools`
+**Tools & Environment**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman&theme=dark" alt="Development Tools"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,bruno&theme=dark" />
 </p>
 
-### `currently_working_on`
+### `04 // currently_learning`
 
 ```bash
-$ git status
+$ cat learning.log
 
-On branch development
+[+] Laravel
+[+] JavaScript
+[+] Tailwind CSS
+[+] REST API
 
-Changes not staged for commit:
-  modified:   skills
-  modified:   experience
-  modified:   mindset
-
-nothing is ever finished.
+[STATUS] In progress...
 ```
 
-### `find_me`
+### `05 // outside_the_screen`
 
 ```bash
-$ connect --github
+$ ls ~/life/
+
+reading/
+running/
+photography/
 ```
 
-[GitHub](https://github.com/kasepsyudin-star)
+### `06 // find_me`
+
+```bash
+$ ssh github
+```
+
+[github.com/kasepsyudin-star](https://github.com/kasepsyudin-star)
 
 ---
 
 <div align="center">
 
-`ACCESS GRANTED`
+```bash
+$ echo "Control is an illusion."
+```
 
-*Control is an illusion.*
+**Goodbye, friend.**
 
 </div>

@@ -1,55 +1,36 @@
-# `root@localhost:~# whoami`
+# `whoami`
 
 ```bash
-┌──(yus㉿localhost)-[~]
-└─$ whoami
-
+$ whoami
 Yus
 
-└─$ cat /etc/profile
+$ role
+Informatics Student
 
-ROLE        : Informatics Student
-LOCATION    : Bali, Indonesia
-FOCUS       : Web Development
-INTERESTS   : Technology, Backend, Photography
-STATUS      : Always learning...
+$ location
+Bali, Indonesia
+
+$ interests
+Web Development, Technology, Photography
+
+$ currently_learning
+Laravel, JavaScript, Tailwind CSS, REST API
+
+$ hobbies
+Reading, Running, Photography
+
+$ status
+Always learning...
 ```
 
-### `01` — SYSTEM INFORMATION
+### `tech_stack`
 
-```bash
-$ cat currently_learning.txt
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,php,laravel,tailwind,mysql,java,python&theme=dark](https://skillicons.dev/icons?i=html,css,js,php,laravel,tailwind,mysql,java,python\&theme=dark)" alt="Tech Stack" /> \</p>
 
-Laravel
-REST API
-JavaScript
-Tailwind CSS
-MySQL
-```
+### `tools`
 
-### `02` — TECH STACK
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,linux,vscode,postman&theme=dark](https://skillicons.dev/icons?i=git,github,linux,vscode,postman\&theme=dark)" alt="Development Tools" /> \</p>
 
-`HTML5` · `CSS3` · `JavaScript` · `PHP` · `Laravel` · `Tailwind CSS` · `MySQL` · `Java` · `Python`
+### `find_me`
 
-### `03` — TOOLS
-
-`Linux` · `Git` · `GitHub` · `Postman` · `Bruno` · `VS Code`
-
-### `04` — BEYOND THE SCREEN
-
-Reading · Running · Photography
-
-### `05` — CONNECTION
-
-```bash
-$ ssh github.com/kasepsyudin-star
-```
-
-[github.com/kasepsyudin-star](https://github.com/kasepsyudin-star)
-
----
-
-```bash
-$ echo "The world is not a binary."
-$ echo "Keep questioning. Keep building."
-```
+[GitHub](https://github.com/kasepsyudin-star)

@@ -4,15 +4,15 @@
 
 </div>
 
-### `01 // identity`
+### `01  identity`
 `Yus` · Informatics Student · Bali, Indonesia · *Always learning.*
 
-### `02 // stack`
+### `02  stack`
 <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,php,laravel,mysql,git,github,vscode,linux,postman&theme=dark" alt="Tech stack" />
 
-### `03 // focus`
+### `03  focus`
 * **Building / learning:** Laravel, JavaScript, Tailwind CSS, REST API
 * **Outside code:** Photography, reading, running
 
-### `04 // connect`
+### `04  connect`
 [`github.com/kasepsyudin-star`](https://github.com/kasepsyudin-star) — *"Control is an illusion."*

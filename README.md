@@ -10,13 +10,7 @@
 
 **Justin** · Informatics Student · Bali, Indonesia
 
-\<sub>Always learning.\</sub>
-
-\<br/>
-
-\<sub>
-&#x20; "Understand the system. Question the world. Stay human."
-\</sub>
+\<sub>Always learning. Always questioning.\</sub>
 
 \</div>
 
@@ -48,9 +42,7 @@
 
 **Creative & Media**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=photoshop,premiere&theme=dark](https://skillicons.dev/icons?i=photoshop,premiere\&theme=dark)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=photoshop,premiere&theme=dark](https://skillicons.dev/icons?i=photoshop,premiere\&theme=dark)" /> \</p>
 
 ---
 
@@ -71,11 +63,19 @@
 
 ### `04 connection`
 
-\<p>   \<a href="[https://github.com/kasepsyudin-star](https://github.com/kasepsyudin-star)">     \<img src="[https://img.shields.io/badge/GitHub-kasepsyudin--star-3fb950?style=flat-square&logo=github&logoColor=3fb950&labelColor=0d1117](https://img.shields.io/badge/GitHub-kasepsyudin--star-3fb950?style=flat-square\&logo=github\&logoColor=3fb950\&labelColor=0d1117)" />   \</a> \</p>
+\<p>
+&#x20; \<a href="[https://github.com/kasepsyudin-star](https://github.com/kasepsyudin-star)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-kasepsyudin--star-3fb950?style=flat-square&logo=github&logoColor=3fb950&labelColor=0d1117](https://img.shields.io/badge/GitHub-kasepsyudin--star-3fb950?style=flat-square\&logo=github\&logoColor=3fb950\&labelColor=0d1117)" />
+&#x20; \</a>
+\</p>
 
 ---
 
 \<div align="center">
+
+\<sub>\<i>Understand the system. Stay human.\</i>\</sub>
+
+\<br/>
 
 \<sub>\<i>Goodbye, friend.\</i>\</sub>
 

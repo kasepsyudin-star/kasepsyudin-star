@@ -1,33 +1,55 @@
-# `whoami`
+# `root@localhost:~# whoami`
 
 ```bash
-$ whoami
+┌──(yus㉿localhost)-[~]
+└─$ whoami
+
 Yus
 
-$ role
-Informatics Student
+└─$ cat /etc/profile
 
-$ location
-Bali, Indonesia
-
-$ interests
-Web Development, Technology, Photography
-
-$ currently_learning
-Vue.js, Nuxt.js, Tailwind CSS
-
-$ hobbies
-Reading, Running, Photography
-
-$ status
-Always learning...
+ROLE        : Informatics Student
+LOCATION    : Bali, Indonesia
+FOCUS       : Web Development
+INTERESTS   : Technology, Backend, Photography
+STATUS      : Always learning...
 ```
 
-### `tech_stack`
+### `01` — SYSTEM INFORMATION
 
-`HTML` · `CSS` · `JavaScript` · `PHP` · `Java` · `Python` · `Vue.js` · `Nuxt.js`
+```bash
+$ cat currently_learning.txt
 
-### `find_me`
+Laravel
+REST API
+JavaScript
+Tailwind CSS
+MySQL
+```
 
-[GitHub](https://github.com/kasepsyudin-star)
+### `02` — TECH STACK
 
+`HTML5` · `CSS3` · `JavaScript` · `PHP` · `Laravel` · `Tailwind CSS` · `MySQL` · `Java` · `Python`
+
+### `03` — TOOLS
+
+`Linux` · `Git` · `GitHub` · `Postman` · `Bruno` · `VS Code`
+
+### `04` — BEYOND THE SCREEN
+
+Reading · Running · Photography
+
+### `05` — CONNECTION
+
+```bash
+$ ssh github.com/kasepsyudin-star
+```
+
+[github.com/kasepsyudin-star](https://github.com/kasepsyudin-star)
+
+---
+
+```bash
+$ echo "The world is not a binary."
+$ echo "Keep questioning. Keep building."
+```

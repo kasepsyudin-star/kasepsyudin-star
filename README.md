@@ -48,7 +48,7 @@
 <p>
   <img src="https://skillicons.dev/icons?i=photoshop,premiere&theme=dark" />
 </p>
-<sub>CapCut · Video Editing</sub>
+
 
 ---
 

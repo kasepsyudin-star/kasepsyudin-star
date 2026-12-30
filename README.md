@@ -38,24 +38,21 @@ photography/
 
 **Languages & Frameworks**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,tailwind,java,python&theme=dark" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,tailwind,java,python&theme=dark" alt="Languages and Frameworks" />
 </p>
 
 **Database**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="Database" />
 </p>
 
 **Tools & Environment**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,bruno&theme=dark" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/FileZilla-BF0000?style=flat-square&logo=filezilla&logoColor=white" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,bruno&theme=dark" alt="Tools" />
+  <img src="https://img.shields.io/badge/FileZilla-BF0000?style=flat-square&logo=filezilla&logoColor=white" alt="FileZilla" />
 </p>
 
 ### `04 // currently_learning`
@@ -87,7 +84,9 @@ photography/
 $ ssh github
 ```
 
-[github.com/kasepsyudin-star](https://github.com/kasepsyudin-star)
+<a href="https://github.com/kasepsyudin-star">
+  github.com/kasepsyudin-star
+</a>
 
 ---
 

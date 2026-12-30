@@ -7,7 +7,7 @@
 
 <div align="center">
 
-### `01  identity`
+### `identity`
 
 **Yus** · Informatics Student · Bali, Indonesia
 
@@ -17,7 +17,7 @@
 
 ---
 
-### `02 technology_stack`
+### `01 technology_stack`
 
 **Frontend**
 
@@ -52,7 +52,7 @@
 
 ---
 
-### `03  currently_learning`
+### `02  currently_learning`
 
 - Laravel
 - JavaScript
@@ -61,13 +61,13 @@
 
 ---
 
-### `04  interests`
+### `03  interests`
 
 `Web Development` · `Technology` · `Photography` · `Reading` · `Running`
 
 ---
 
-### `05  connection`
+### `04  connection`
 
 <p>
   <a href="https://github.com/kasepsyudin-star">

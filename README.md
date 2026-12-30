@@ -1,58 +1,84 @@
- <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=120&section=header&text=yus@localhost&fontSize=36&fontColor=3fb950&fontAlignY=50&desc=Hello,%20friend.%20%E2%80%94%20Informatics%20Student%20//%20Bali&descAlignY=76&descColor=8b949e" width="100%" alt="yus@localhost header" />
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0d1117&height=180&section=header&text=yus@localhost&fontColor=3fb950&fontSize=48&fontAlignY=40&desc=Hello%2C%20friend.%20%E2%80%94%20Informatics%20Student%20%2F%2F%20Bali&descAlignY=62&descSize=14&animation=fadeIn" width="100%" />
 
 </div>
 
-### `01  identity`
+<div align="center">
 
-`Yus` · Informatics Student · Bali, Indonesia · *Always learning.*
+### `01 // identity`
 
-### `02  technology_stack`
+**Yus** · Informatics Student · Bali, Indonesia
 
-**Frontend Development**
+<sub>Always learning.</sub>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,tailwind&theme=dark" alt="Frontend technologies" />
+</div>
 
-**Backend Development**
+---
 
-<img src="https://skillicons.dev/icons?i=php,laravel&theme=dark" alt="Backend technologies" />
+### `02 // technology_stack`
+
+**Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind&theme=dark" />
+</p>
+
+**Backend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel&theme=dark" />
+</p>
 
 **Database**
 
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="Database technologies" />
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
+</p>
 
 **Tools & Environment**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman&theme=dark" alt="Development tools" />
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman&theme=dark" />
+</p>
 
 **Creative & Media**
 
-<img src="https://skillicons.dev/icons?i=photoshop,premiere&theme=dark" alt="Creative tools" />
+<p>
+  <img src="https://skillicons.dev/icons?i=photoshop,premiere&theme=dark" />
+</p>
+<sub>CapCut · Video Editing</sub>
 
-`CapCut` · Video Editing
+---
 
-### `03  currently_learning`
+### `03 // currently_learning`
 
 - Laravel
 - JavaScript
 - Tailwind CSS
 - REST API
 
-### `04  interests`
+---
 
-- Web Development
-- Technology
-- Photography
-- Reading
-- Running
+### `04 // interests`
 
-### `05 connection`
+`Web Development` · `Technology` · `Photography` · `Reading` · `Running`
 
-[github.com/kasepsyudin-star](https://github.com/kasepsyudin-star)
+---
+
+### `05 // connection`
+
+<p>
+  <a href="https://github.com/kasepsyudin-star">
+    <img src="https://img.shields.io/badge/GitHub-kasepsyudin--star-3fb950?style=flat-square&logo=github&logoColor=3fb950&labelColor=0d1117" />
+  </a>
+</p>
+
+---
 
 <div align="center">
 
-*Goodbye, friend.*
+<sub><i>Goodbye, friend.</i></sub>
 
 </div>

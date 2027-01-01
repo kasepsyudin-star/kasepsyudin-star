@@ -8,7 +8,7 @@
 
 ### identity
 
-**Justin** · Informatics Student · Bali, Indonesia
+**Justin** · Informatics Student · Indonesia
 
 <sub>Always learning.</sub>
 
